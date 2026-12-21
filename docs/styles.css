@@ -259,3 +259,10 @@
     grid-column: auto;
   }
 }
+
+
+/* Identidade visual: logo oficial */
+.brand-icon.brand-logo{display:block;object-fit:contain;background:transparent;border-radius:0;padding:0;letter-spacing:normal;}
+.auth-card .brand-icon.brand-logo{width:72px;height:72px;margin:0 auto 12px;}
+.brand .brand-icon.brand-logo{width:44px;height:44px;}
+.mobile-brand .brand-icon.brand-logo{width:32px;height:32px;}
