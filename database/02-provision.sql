@@ -4,10 +4,13 @@
 begin;
 do $$
 declare
-  email_a text := 'victorkuroasaki@hotmail.com';
-  email_b text := 'ana.erdman2021@gmail.com';
+  email_a text := 'EMAIL_DO_USUARIO_1';
+  email_b text := 'EMAIL_DO_USUARIO_2';
   a uuid; b uuid; wa uuid; wb uuid; wf uuid;
 begin
+  if email_a='EMAIL_DO_USUARIO_1' or email_b='EMAIL_DO_USUARIO_2' then
+    raise exception 'Substitua os dois marcadores pelos e-mails dos usuários somente nesta cópia local, antes de executar.';
+  end if;
   select id into a from auth.users where lower(email)=lower(email_a);
   select id into b from auth.users where lower(email)=lower(email_b);
   if a is null or b is null or a=b then

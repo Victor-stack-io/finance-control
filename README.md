@@ -26,3 +26,13 @@ Consulte [V5_IMPORTACAO_UNIVERSAL.md](V5_IMPORTACAO_UNIVERSAL.md) para instalaç
 
 ## V6 — Importação e conciliação de faturas
 Consulte [V6_IMPORTACAO_CONCILIACAO.md](V6_IMPORTACAO_CONCILIACAO.md). Aplique a migração 11 antes de publicar a nova versão.
+
+
+## Segurança e publicação
+- O script público `database/02-provision.sql` contém apenas marcadores. Para provisionar, copie-o como `database/02-provision.local.sql` (já ignorado pelo Git), substitua os marcadores nessa cópia e execute-a no SQL Editor do Supabase. Nunca faça commit da cópia preenchida.
+- A chave em `docs/config.js` deve ser somente a chave publicável do Supabase. Nunca use `service_role`, `sb_secret` ou credenciais administrativas no frontend.
+- O service worker é intencionalmente online-only e não armazena dados financeiros em cache.
+- Execute `database/00-audit-migrations.sql` no SQL Editor para verificar a presença dos objetos das migrações. A existência de objetos não comprova sozinha quando nem por quem cada script foi executado; confira também o histórico operacional do projeto.
+
+## Ícones PWA
+O manifesto referencia um ícone PNG 192x192, um SVG escalável e a logo PNG original de 1024x1024 como fallback. O ícone PNG de 192x192 tem fundo opaco para melhor compatibilidade entre plataformas.
