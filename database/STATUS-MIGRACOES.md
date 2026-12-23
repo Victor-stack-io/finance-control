@@ -12,8 +12,8 @@
 | 4 | `04-premium.sql` | Recorrências, orçamentos e metas |
 | 5 | `05-test-premium.sql` | Testes transacionais premium |
 | 6 | `06-credit-cards.sql` | Faturas e itens de cartão |
-| 7 | `07-test-credit-cards.sql` | Testes de faturas e proteção de lançamentos |
-| 8 | `08-banks-and-cards.sql` | Cadastro de bancos e cartões |
+| 7 | `08-banks-and-cards.sql` | Cadastro de bancos e cartões (altera a função de faturas para receber cartão UUID) |
+| 8 | `07-test-credit-cards.sql` | Testes da gravação de faturas no modelo com cartão UUID |
 | 9 | `09-test-banks-and-cards.sql` | Testes de múltiplos bancos/cartões |
 | 10 | `10-card-analytics.sql` | Categorias, regras e limites de cartões |
 | 11 | `11-card-reconciliation.sql` | Saldo anterior e conciliação V6 |
