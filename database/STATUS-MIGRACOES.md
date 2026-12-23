@@ -21,7 +21,11 @@
 
 Execute somente scripts que ainda não foram aplicados, na ordem indicada e após backup adequado. Não reexecute scripts de instalação única ou migrações não idempotentes sem revisão.
 
-## Compatibilidade do teste de cartões\n\nO arquivo `07-test-credit-cards.sql` deve ser executado **após** a migração `08-banks-and-cards.sql`, pois essa migração substitui o parâmetro textual do cartão pelo ID UUID de `fin_credit_cards`. O arquivo `09-test-banks-and-cards.sql` verifica bancos/cartões e o arquivo `12-test-card-reconciliation.sql` verifica a função V6.\n\n## Como conferir
+## Compatibilidade do teste de cartões
+
+O arquivo `07-test-credit-cards.sql` deve ser executado **após** a migração `08-banks-and-cards.sql`, pois essa migração substitui o parâmetro textual do cartão pelo ID UUID de `fin_credit_cards`. O arquivo `09-test-banks-and-cards.sql` verifica bancos/cartões e o arquivo `12-test-card-reconciliation.sql` verifica a função V6.
+
+## Como conferir
 
 1. Confirme que está no projeto Supabase correto (nome e Project ID).
 2. Execute `00-audit-migrations.sql`. Ele é somente leitura e mostra se os objetos principais existem.
