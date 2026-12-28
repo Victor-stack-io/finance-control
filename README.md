@@ -35,4 +35,4 @@ Consulte [V6_IMPORTACAO_CONCILIACAO.md](V6_IMPORTACAO_CONCILIACAO.md). Aplique a
 - Execute `database/00-audit-migrations.sql` no SQL Editor para verificar a presença dos objetos das migrações. A existência de objetos não comprova sozinha quando nem por quem cada script foi executado; confira também o histórico operacional do projeto.
 
 ## Ícones PWA
-O manifesto referencia um ícone PNG 192x192, um SVG escalável e a logo PNG original de 1024x1024 como fallback. O ícone PNG de 192x192 tem fundo opaco para melhor compatibilidade entre plataformas.
+O manifesto referencia ícones PNG de 192x192 e 512x512, além da logo original de 1024x1024. Os ícones dedicados têm fundo opaco para melhor compatibilidade entre plataformas.
