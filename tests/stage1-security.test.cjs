@@ -27,7 +27,7 @@ test('manifesto PWA declara ícones PNG reais de 192x192 e 512x512', () => {
 
 test('importação com estorno usa a RPC V6 para persistir movement_type', () => {
   const cards = fs.readFileSync(path.join(root, 'docs/cards.js'), 'utf8');
-  assert.match(cards, /items\\.some\\(r=>\\['payment','credit','fee'\\]\\.includes\\(r\\.movement_type\\)/);
+  assert.ok(cards.includes("items.some(r=>['payment','credit','fee'].includes(r.movement_type)"), 'estornos não acionam a RPC V6');
 });
 test('script versionado de provisionamento não contém e-mails pessoais', () => {
   const sql = fs.readFileSync(path.join(root, 'database/02-provision.sql'), 'utf8');
